@@ -16,9 +16,9 @@ Full Stack .NET Developer with 2.5+ years of experience building enterprise web 
 
 ## Featured Work
 
-- **LeaveFlow API** *(Upcoming)* — Original ASP.NET Core Web API with EF Core, SQL Server, JWT + RBAC, Swagger, xUnit tests, and Docker.
-- **AI Face Recognition Attendance System** — Python, Django, InsightFace, ONNX Runtime, Celery/Redis, and SQL Server for multi-camera RTSP attendance and biometric reconciliation.
-- **Performance Management System** — ASP.NET Core MVC & SQL Server multi-tier appraisal workflow reference (White-Collar & Blue-Collar).
+- **[LeaveFlow-API](https://github.com/Akshat1124-Mamba/LeaveFlow-API)** — Original ASP.NET Core 8 Web API for employee leave & approval workflows with EF Core, SQL Server, JWT + RBAC, Swagger, xUnit tests, and Docker.
+- **AI Face Recognition Attendance System** — Python, Django, InsightFace, ONNX Runtime, Celery/Redis, and SQL Server for multi-camera RTSP attendance and biometric reconciliation. *(Private — under sanitization)*
+- **Performance Management System** — ASP.NET Core MVC & SQL Server multi-tier appraisal workflow reference (White-Collar & Blue-Collar). *(Private — under sanitization)*
 
 ## Contact
 
